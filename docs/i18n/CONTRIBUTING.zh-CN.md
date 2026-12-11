@@ -28,7 +28,7 @@ pytest tests/ -v
 2. 提交信息采用 [`.gitmessage`](../../.gitmessage) 定义的 `<type>(<scope>): <subject>` 格式。运行一次 `git config commit.template .gitmessage`，即可在编辑器中载入该模板。
 3. 向 `main` 发起 pull request，标题同样遵循提交头格式。
 
-如果你使用 AI 编程助手，`.agents/skills/` 中的 `git-*` 技能已遵循上述规则，详见 [AGENTS.md](../../AGENTS.md)。
+如果你使用 AI 编程助手，[AGENTS.md](../../AGENTS.md) 已为其写明上述规则。
 
 ## 修改规则
 

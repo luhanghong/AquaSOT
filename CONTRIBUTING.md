@@ -28,7 +28,7 @@ pytest tests/ -v
 2. Commit with the `<type>(<scope>): <subject>` format defined in [`.gitmessage`](.gitmessage). Run `git config commit.template .gitmessage` once to load it in your editor.
 3. Open a pull request against `main`; its title follows the same commit header format.
 
-If you use an AI coding agent, the `git-*` skills in `.agents/skills/` follow these rules; see [AGENTS.md](AGENTS.md).
+If you use an AI coding agent, [AGENTS.md](AGENTS.md) gives it these rules.
 
 ## Change Rules
 

@@ -185,9 +185,8 @@ ros2_ws/
 *.bag.active
 
 # Project-local
-# Claude Code: keep local settings out, track the skills adapter link
-.claude/*
-!.claude/skills
+# Claude Code: keep local settings out
+.claude/settings.local.json
 
 # Python packaging and environments (beyond the sections above)
 build/
