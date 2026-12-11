@@ -1,6 +1,6 @@
 # 为 AquaSOT 做贡献
 
-[English](../../CONTRIBUTING.md) | 简体中文
+<p><a href="../../CONTRIBUTING.md">English</a> | <b>简体中文</b></p>
 
 感谢你帮助改进 AquaSOT。请遵守 [行为准则](../../CODE_OF_CONDUCT.md)。安全问题请勿提交到公开 issue，请按 [SECURITY.md](../../SECURITY.md) 中的方式报告。
 

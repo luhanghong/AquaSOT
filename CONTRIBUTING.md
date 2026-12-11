@@ -1,6 +1,6 @@
 # Contributing to AquaSOT
 
-English | [简体中文](docs/i18n/CONTRIBUTING.zh-CN.md)
+<p><b>English</b> | <a href="docs/i18n/CONTRIBUTING.zh-CN.md">简体中文</a></p>
 
 Thank you for helping improve AquaSOT. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md). Security problems never go to public issues; report them as described in [SECURITY.md](SECURITY.md).
 
