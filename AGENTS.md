@@ -129,16 +129,14 @@ python scripts/fetch_artifacts.py --verify_only  # Verify local copies only
 ## Conventions
 
 - Commits and branching follow `.gitmessage` (see its `Workflow:` and
-  `Adopted:` lines). Use the `git-*` skills, installed per user, for git
-  operations; they apply `.gitmessage`, which is normative for the
-  repository's commit and merge messages.
+  `Adopted:` lines), which is normative for the repository's commit and
+  merge messages.
 - `README.md` and `CONTRIBUTING.md` are canonical English; each
   translation (`docs/i18n/<NAME>.<locale>.md`) changes in the same change
-  set. The `repo-docs` skill owns the front-page documents (README,
-  CONTRIBUTING, CODE_OF_CONDUCT, SECURITY, LICENSE, and when needed TERMS,
-  NOTICE, and COPYING), their translations, the header images in
-  `.github/assets/`, and the settings record `.github/settings.yml`.
-  README files may use emoji; README and CONTRIBUTING files and their
+  set. The front-page documents (README, CONTRIBUTING, CODE_OF_CONDUCT,
+  SECURITY, LICENSE, and when needed TERMS, NOTICE, and COPYING), their
+  translations, the header images in `.github/assets/`, and the settings
+  record `.github/settings.yml` change together. README files may use emoji; README and CONTRIBUTING files and their
   translations may use non-English text.
 - `.github/settings.yml` records the GitHub "About" panel (description,
   website, topics) and the template flag. GitHub does not read it: change
@@ -147,9 +145,8 @@ python scripts/fetch_artifacts.py --verify_only  # Verify local copies only
 - `.github/rulesets/protect-main.json` records the GitHub ruleset that
   blocks deleting and force-pushing `main`. GitHub does not read it
   either: it is imported on GitHub by hand, and only when the user asks
-  for it (the **main protection** option of `repo-init`). It holds only
-  rules that apply under every workflow variant; `github-flow` and
-  `git-flow` add a pull request rule. A change made on GitHub is copied
+  for it. It holds only rules that apply under every branching workflow;
+  a workflow that merges through pull requests adds a pull request rule. A change made on GitHub is copied
   back into the file.
 - When a change makes a doc inaccurate, fix the doc in the same change set.
 
@@ -159,7 +156,5 @@ python scripts/fetch_artifacts.py --verify_only  # Verify local copies only
   thin adapter that imports it, never a copy; `CLAUDE.md` holds only the
   `@AGENTS.md` import for Claude Code.
 - `.agents/skills/<name>/SKILL.md`: project-specific skills, when the
-  project has any (none yet). General skills, such as the `git-*`, `hf-*`,
-  and `repo-*` sets, are installed per user, not here. A tool that reads
-  skills only from its own directory gets a relative link,
-  `.<tool>/skills -> ../.agents/skills`.
+  project has any (none yet). A tool that reads skills only from its own
+  directory gets a relative link, `.<tool>/skills -> ../.agents/skills`.
