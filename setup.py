@@ -30,7 +30,7 @@ setup(
     long_description=long_description,
     long_description_content_type='text/markdown',
     author='Luhang Hong',
-    url='https://github.com/rohanhong/AquaSOT',
+    url='https://github.com/luhanghong/AquaSOT',
     packages=find_packages(include=['lib', 'lib.*']),
     install_requires=read_requirements('requirements.txt'),
     extras_require={
@@ -59,8 +59,8 @@ setup(
     ],
     keywords='underwater tracking sonar rgb multi-modal object-tracking deep-learning',
     project_urls={
-        'Documentation': 'https://github.com/rohanhong/AquaSOT/tree/main/docs',
-        'Source': 'https://github.com/rohanhong/AquaSOT',
-        'Tracker': 'https://github.com/rohanhong/AquaSOT/issues',
+        'Documentation': 'https://github.com/luhanghong/AquaSOT/tree/main/docs',
+        'Source': 'https://github.com/luhanghong/AquaSOT',
+        'Tracker': 'https://github.com/luhanghong/AquaSOT/issues',
     },
 )

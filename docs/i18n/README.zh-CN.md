@@ -9,17 +9,17 @@
 <p><b>面向水下环境的端到端 RGB-声呐单目标跟踪</b></p>
 
 <p>
-  <a href="../../LICENSE"><img alt="License" src="https://img.shields.io/github/license/rohanhong/AquaSOT"></a>
-  <a href="https://github.com/rohanhong/AquaSOT/releases"><img alt="Release" src="https://img.shields.io/github/v/release/rohanhong/AquaSOT"></a>
+  <a href="../../LICENSE"><img alt="License" src="https://img.shields.io/github/license/luhanghong/AquaSOT"></a>
+  <a href="https://github.com/luhanghong/AquaSOT/releases"><img alt="Release" src="https://img.shields.io/github/v/release/luhanghong/AquaSOT"></a>
   <a href="https://www.python.org/downloads/"><img alt="Python" src="https://img.shields.io/badge/python-3.8%2B-3776AB?logo=python&logoColor=white"></a>
   <a href="https://pytorch.org/"><img alt="PyTorch" src="https://img.shields.io/badge/pytorch-2.3-EE4C2C?logo=pytorch&logoColor=white"></a>
   <!-- Reserved badges: uncomment when the service exists.
-  <a href="https://github.com/rohanhong/AquaSOT/actions/workflows/<workflow>"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/rohanhong/AquaSOT/<workflow>?branch=main"></a>
+  <a href="https://github.com/luhanghong/AquaSOT/actions/workflows/<workflow>"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/luhanghong/AquaSOT/<workflow>?branch=main"></a>
   -->
   <a href="https://hdl.handle.net/10356/213865"><img alt="NTU Dissertation" src="https://img.shields.io/badge/NTU%20Dissertation-2026-4b44ce"></a>
   <a href="https://doi.org/10.5281/zenodo.23758685"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.23758685.svg"></a>
-  <a href="https://github.com/rohanhong/AquaSOT/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/rohanhong/AquaSOT"></a>
-  <a href="https://github.com/rohanhong/AquaSOT/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/rohanhong/AquaSOT?style=flat"></a>
+  <a href="https://github.com/luhanghong/AquaSOT/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/luhanghong/AquaSOT"></a>
+  <a href="https://github.com/luhanghong/AquaSOT/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/luhanghong/AquaSOT?style=flat"></a>
   <a href="https://agents.md"><img alt="AGENTS.md" src="https://img.shields.io/badge/AGENTS.md-ready-24292f"></a>
 </p>
 
@@ -37,7 +37,7 @@ Sonar Input --> ViT Backbone --+
 
 ## 📰 动态
 
-- **2026-10-29**：代码以 [v1.0.0](https://github.com/rohanhong/AquaSOT/releases/tag/v1.0.0) 和 [v1.0.1](https://github.com/rohanhong/AquaSOT/releases/tag/v1.0.1) 发布，并存档于 Zenodo（[10.5281/zenodo.23758685](https://doi.org/10.5281/zenodo.23758685)）。
+- **2026-10-29**：代码以 [v1.0.0](https://github.com/luhanghong/AquaSOT/releases/tag/v1.0.0) 和 [v1.0.1](https://github.com/luhanghong/AquaSOT/releases/tag/v1.0.1) 发布，并存档于 Zenodo（[10.5281/zenodo.23758685](https://doi.org/10.5281/zenodo.23758685)）。
 
 ## ✨ 亮点
 
@@ -54,7 +54,7 @@ Sonar Input --> ViT Backbone --+
 1. 克隆仓库并安装：
 
    ```bash
-   git clone https://github.com/rohanhong/AquaSOT.git
+   git clone https://github.com/luhanghong/AquaSOT.git
    cd AquaSOT
    conda env create -f environment.yml
    conda activate aquasot_env_py38
@@ -221,10 +221,10 @@ AquaSOT 基于以下工作：
 
 ## ⭐ Star 历史
 
-<a href="https://www.star-history.com/#rohanhong/AquaSOT&Date">
+<a href="https://www.star-history.com/#luhanghong/AquaSOT&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=rohanhong/AquaSOT&type=Date&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=rohanhong/AquaSOT&type=Date">
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=rohanhong/AquaSOT&type=Date" width="600">
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=luhanghong/AquaSOT&type=Date&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=luhanghong/AquaSOT&type=Date">
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=luhanghong/AquaSOT&type=Date" width="600">
   </picture>
 </a>

@@ -13,7 +13,7 @@ AquaSOT is a research prototype, not hardened for production use.
 Please do not report security problems in public issues, discussions, or pull
 requests.
 
-Report them privately: [Report a vulnerability](https://github.com/rohanhong/AquaSOT/security/advisories/new)
+Report them privately: [Report a vulnerability](https://github.com/luhanghong/AquaSOT/security/advisories/new)
 (the **Security** tab, then **Report a vulnerability**).
 
 Include what you can of:
