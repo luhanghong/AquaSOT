@@ -128,9 +128,11 @@ python scripts/fetch_artifacts.py --verify_only  # Verify local copies only
 
 ## Conventions
 
-- Commits and branching follow `.gitmessage` (see its `Workflow:` and
-  `Adopted:` lines), which is normative for the repository's commit and
-  merge messages.
+- Trunk-based: commit directly to `main`; short-lived branches are optional.
+  Never force-push or rewrite `main`.
+- Commit messages follow
+  [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/), and
+  branch names follow [Conventional Branch](https://conventionalbranch.org/).
 - `README.md` and `CONTRIBUTING.md` are canonical English; each
   translation (`docs/i18n/<NAME>.<locale>.md`) changes in the same change
   set. The front-page documents (README, CONTRIBUTING, CODE_OF_CONDUCT,

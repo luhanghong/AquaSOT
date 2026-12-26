@@ -24,8 +24,8 @@ pytest tests/ -v
 
 ## Workflow
 
-1. Fork the repository and create a branch named per [`.gitmessage`](.gitmessage) (Branch Naming, Variant B): `<type>/<scope>/<short-desc>`, for example `feature/fusion/weak-weight`.
-2. Commit with the `<type>(<scope>): <subject>` format defined in [`.gitmessage`](.gitmessage). Run `git config commit.template .gitmessage` once to load it in your editor.
+1. Fork the repository and create a branch named per [Conventional Branch](https://conventionalbranch.org/), for example `feature/fusion-weak-weight`.
+2. Commit in the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) format, `<type>(<scope>): <subject>`.
 3. Open a pull request against `main`; its title follows the same commit header format.
 
 If you use an AI coding agent, [AGENTS.md](AGENTS.md) gives it these rules.
@@ -40,7 +40,7 @@ If you use an AI coding agent, [AGENTS.md](AGENTS.md) gives it these rules.
 ## Before You Open a Pull Request
 
 - [ ] `pytest tests/ -v` passes.
-- [ ] Commit messages and the branch name follow `.gitmessage`.
+- [ ] Commit messages follow Conventional Commits, and the branch name follows Conventional Branch.
 - [ ] Docs and translations reflect the change.
 - [ ] No datasets, checkpoints, or outputs (`data/`, `outputs/`, `*.pth`) are committed.
 

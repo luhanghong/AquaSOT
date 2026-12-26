@@ -24,8 +24,8 @@ pytest tests/ -v
 
 ## 工作流程
 
-1. Fork 本仓库，按 [`.gitmessage`](../../.gitmessage)（Branch Naming，Variant B）命名分支：`<type>/<scope>/<short-desc>`，例如 `feature/fusion/weak-weight`。
-2. 提交信息采用 [`.gitmessage`](../../.gitmessage) 定义的 `<type>(<scope>): <subject>` 格式。运行一次 `git config commit.template .gitmessage`，即可在编辑器中载入该模板。
+1. Fork 本仓库，按 [Conventional Branch](https://conventionalbranch.org/) 命名分支，例如 `feature/fusion-weak-weight`。
+2. 提交信息采用 [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) 格式 `<type>(<scope>): <subject>`。
 3. 向 `main` 发起 pull request，标题同样遵循提交头格式。
 
 如果你使用 AI 编程助手，[AGENTS.md](../../AGENTS.md) 已为其写明上述规则。
@@ -40,7 +40,7 @@ pytest tests/ -v
 ## 提交 Pull Request 之前
 
 - [ ] `pytest tests/ -v` 通过。
-- [ ] 提交信息与分支名符合 `.gitmessage`。
+- [ ] 提交信息符合 Conventional Commits，分支名符合 Conventional Branch。
 - [ ] 文档与翻译已反映本次改动。
 - [ ] 未提交数据集、权重或输出文件（`data/`、`outputs/`、`*.pth`）。
 
