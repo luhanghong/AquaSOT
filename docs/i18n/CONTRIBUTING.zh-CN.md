@@ -24,9 +24,11 @@ pytest tests/ -v
 
 ## 工作流程
 
-1. Fork 本仓库，按 [Conventional Branch](https://conventionalbranch.org/) 命名分支，例如 `feature/fusion-weak-weight`。
+AquaSOT 由一位维护者维护，采用 GitHub flow：所有改动（包括维护者自己的）都通过 pull request 进入 `main`。
+
+1. Fork 本仓库，从 `main` 创建分支，按 [Conventional Branch](https://conventionalbranch.org/) 命名：新功能用 `feature/`，修复用 `bugfix/`，文档、构建和日常维护用 `chore/`。例如 `feature/fusion-weak-weight`。
 2. 提交信息采用 [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) 格式 `<type>(<scope>): <subject>`。
-3. 向 `main` 发起 pull request，标题同样遵循提交头格式。
+3. 向 `main` 发起 pull request，标题同样遵循提交头格式。合并时使用 merge commit，你的提交会原样进入 `main`，因此每个提交只做一件事。
 
 如果你使用 AI 编程助手，[AGENTS.md](../../AGENTS.md) 已为其写明上述规则。
 

@@ -128,11 +128,19 @@ python scripts/fetch_artifacts.py --verify_only  # Verify local copies only
 
 ## Conventions
 
-- Trunk-based: commit directly to `main`; short-lived branches are optional.
-  Never force-push or rewrite `main`.
-- Commit messages follow
-  [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/), and
-  branch names follow [Conventional Branch](https://conventionalbranch.org/).
+- GitHub flow with one maintainer: every change, the maintainer's own
+  included, reaches `main` through a pull request merged with a merge commit
+  (no squash, no rebase). No approval is required, because nobody can approve
+  their own pull request, so the maintainer merges their own. Never push to
+  `main` directly.
+- Branches start from `main`, are deleted after the merge, and follow
+  [Conventional Branch](https://conventionalbranch.org/) with three types:
+  `feature/`, `bugfix/`, and `chore/` (docs, build, and maintenance). There is
+  no `develop`, `release/`, or `hotfix/` branch: an urgent fix is a `bugfix/`,
+  and a release is an annotated `vX.Y.Z` tag on `main`. A pushed release tag
+  is never moved or deleted; a mistake is fixed by the next version.
+- Commit messages and pull request titles follow
+  [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 - `README.md` and `CONTRIBUTING.md` are canonical English; each
   translation (`docs/i18n/<NAME>.<locale>.md`) changes in the same change
   set. The front-page documents (README, CONTRIBUTING, CODE_OF_CONDUCT,
@@ -144,12 +152,12 @@ python scripts/fetch_artifacts.py --verify_only  # Verify local copies only
   website, topics) and the template flag. GitHub does not read it: change
   the file first, then apply it on GitHub by hand; a change made on GitHub
   is copied back into the file.
-- `.github/rulesets/protect-main.json` records the GitHub ruleset that
-  blocks deleting and force-pushing `main`. GitHub does not read it
-  either: it is imported on GitHub by hand, and only when the user asks
-  for it. It holds only rules that apply under every branching workflow;
-  a workflow that merges through pull requests adds a pull request rule. A change made on GitHub is copied
-  back into the file.
+- `.github/rulesets/*.json` records the GitHub rulesets: `main.json`
+  (merge-commit pull requests only, no force-push, no deletion) and
+  `release-tags.json` (`v*.*.*` tags cannot be moved or deleted). Neither has
+  a bypass. GitHub does not read these files either: change the file first,
+  then apply it on GitHub, and only when the user asks for it. A change made
+  on GitHub is copied back into the file.
 - When a change makes a doc inaccurate, fix the doc in the same change set.
 
 ## Layout

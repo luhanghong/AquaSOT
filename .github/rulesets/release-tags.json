@@ -1,12 +1,12 @@
 {
-  "name": "protect-main",
-  "target": "branch",
+  "name": "release-tags",
+  "target": "tag",
   "enforcement": "active",
   "conditions": {
     "ref_name": {
       "exclude": [],
       "include": [
-        "refs/heads/main"
+        "refs/tags/v*.*.*"
       ]
     }
   },
@@ -15,7 +15,7 @@
       "type": "deletion"
     },
     {
-      "type": "non_fast_forward"
+      "type": "update"
     }
   ],
   "bypass_actors": []
