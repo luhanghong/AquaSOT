@@ -24,9 +24,11 @@ pytest tests/ -v
 
 ## Workflow
 
-1. Fork the repository and create a branch named per [Conventional Branch](https://conventionalbranch.org/), for example `feature/fusion-weak-weight`.
+AquaSOT has one maintainer and follows GitHub flow: every change, the maintainer's own included, reaches `main` through a pull request.
+
+1. Fork the repository and create a branch from `main`, named per [Conventional Branch](https://conventionalbranch.org/): `feature/` for new behavior, `bugfix/` for fixes, `chore/` for docs, build, and maintenance. For example `feature/fusion-weak-weight`.
 2. Commit in the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) format, `<type>(<scope>): <subject>`.
-3. Open a pull request against `main`; its title follows the same commit header format.
+3. Open a pull request against `main`; its title follows the same commit header format. It is merged with a merge commit, so your commits land on `main` as you wrote them; keep each one a single logical change.
 
 If you use an AI coding agent, [AGENTS.md](AGENTS.md) gives it these rules.
 
