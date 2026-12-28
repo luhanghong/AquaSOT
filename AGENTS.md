@@ -145,19 +145,13 @@ python scripts/fetch_artifacts.py --verify_only  # Verify local copies only
   translation (`docs/i18n/<NAME>.<locale>.md`) changes in the same change
   set. The front-page documents (README, CONTRIBUTING, CODE_OF_CONDUCT,
   SECURITY, LICENSE, and when needed TERMS, NOTICE, and COPYING), their
-  translations, the header images in `.github/assets/`, and the settings
-  record `.github/settings.yml` change together. README files may use emoji; README and CONTRIBUTING files and their
+  translations, and the header images in `.github/assets/` change together.
+  README files may use emoji; README and CONTRIBUTING files and their
   translations may use non-English text.
-- `.github/settings.yml` records the GitHub "About" panel (description,
-  website, topics) and the template flag. GitHub does not read it: change
-  the file first, then apply it on GitHub by hand; a change made on GitHub
-  is copied back into the file.
-- `.github/rulesets/*.json` records the GitHub rulesets: `main.json`
-  (merge-commit pull requests only, no force-push, no deletion) and
-  `release-tags.json` (`v*.*.*` tags cannot be moved or deleted). Neither has
-  a bypass. GitHub does not read these files either: change the file first,
-  then apply it on GitHub, and only when the user asks for it. A change made
-  on GitHub is copied back into the file.
+- Rulesets on GitHub enforce the flow, with no bypass: `main` takes only pull
+  requests merged with a merge commit, with no force push or deletion, and
+  `release-tags` forbids moving or deleting a `v*.*.*` tag. Change a ruleset
+  only when the user asks for it.
 - When a change makes a doc inaccurate, fix the doc in the same change set.
 
 ## Layout
